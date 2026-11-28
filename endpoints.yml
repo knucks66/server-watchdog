@@ -63,3 +63,5 @@ endpoints:
     url: https://api.camionblanccrepes.rumio.world/health
   - name: Spawnwright
     url: https://api.spawnwright.rumio.world/health
+  - name: Almon Ink
+    url: https://api.almon-ink.rumio.world/health
