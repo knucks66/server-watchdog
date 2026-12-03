@@ -98,7 +98,7 @@ echo "=== 4. Restarting idle runners into the slice (skipping busy ones) ==="
 SKIPPED=()
 for unit in "${UNITS[@]}"; do
   [ -z "$unit" ] && continue
-  if systemctl status "$unit" --no-pager 2>/dev/null | grep -q 'Runner.Worker'; then
+  if grep -q 'Runner.Worker' < <(systemctl status "$unit" --no-pager 2>/dev/null); then
     echo "  SKIP (busy — has Runner.Worker): $unit"
     SKIPPED+=("$unit")
     continue
