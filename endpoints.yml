@@ -63,5 +63,3 @@ endpoints:
     url: https://api.camionblanccrepes.rumio.world/health
   - name: Spawnwright
     url: https://api.spawnwright.rumio.world/health
-  - name: The Thrivewell Journey
-    url: https://api.thethrivewelljourney.rumio.world/health
