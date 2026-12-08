@@ -63,3 +63,5 @@ endpoints:
     url: https://api.camionblanccrepes.rumio.world/health
   - name: Spawnwright
     url: https://api.spawnwright.rumio.world/health
+  - name: Velvet Jackpot
+    url: https://api.velvetjackpot.rumioafterdark.com/health
