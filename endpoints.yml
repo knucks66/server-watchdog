@@ -65,3 +65,5 @@ endpoints:
     url: https://api.spawnwright.rumio.world/health
   - name: Thrumhold
     url: https://api.thrumhold.com/health
+  - name: Fallen Orbit
+    url: https://api.fallenorbit.com/health
