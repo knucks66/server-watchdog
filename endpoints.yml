@@ -67,3 +67,5 @@ endpoints:
     url: https://api.thrumhold.com/health
   - name: Fallen Orbit
     url: https://api.fallenorbit.com/health
+  - name: Mercantile Trial Shop
+    url: https://api.mercantile-trial-shop.rumio.world/health
