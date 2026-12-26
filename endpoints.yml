@@ -73,3 +73,5 @@ endpoints:
     url: https://api.jeweller-trial.rumio.world/health
   - name: Hardware Trial
     url: https://api.hardware-trial.rumio.world/health
+  - name: Cottage Trial
+    url: https://api.cottage-trial.rumio.world/health
