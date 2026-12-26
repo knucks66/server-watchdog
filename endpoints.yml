@@ -71,3 +71,5 @@ endpoints:
     url: https://api.mercantile-trial-shop.rumio.world/health
   - name: Jeweller Trial
     url: https://api.jeweller-trial.rumio.world/health
+  - name: Hardware Trial
+    url: https://api.hardware-trial.rumio.world/health
